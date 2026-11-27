@@ -21,7 +21,7 @@
     <img src="https://img.shields.io/badge/EXPERIMENTS-1000%2B%20Errors%20Embraced-4A0E17?style=for-the-badge&labelColor=1A0507&color=F7E7CE" alt="Errors" />
   </a>
   <a href="https://github.com/your-username">
-    <img src="https://img.shields.io/badge/FOCUS-Rust%20%7C%20Node.js%20%7C%20Audio-4A0E17?style=for-the-badge&labelColor=1A0507&color=D4AF37" alt="Focus" />
+    <img src="https://img.shields.io/badge/FOCUS-Rust%20%7C%20Node.js4A0E17?style=for-the-badge&labelColor=1A0507&color=D4AF37" alt="Focus" />
   </a>
 
 </div>
